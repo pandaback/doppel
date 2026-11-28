@@ -2,7 +2,9 @@
 
 An independent notebook for people who buy through China shopping agents. Not affiliated with doppel.fit or with any agent.
 
-This repository is a static GitHub Pages site. Pages is served from the root of `main`, with Jekyll disabled (`.nojekyll`) so article links stay ordinary links.
+This repository is a static site meant for GitHub Pages from the root of `main`. `.nojekyll` disables Jekyll so article links stay ordinary links.
+
+Enable it on GitHub under Settings → Pages → Build and deployment → Deploy from a branch → Branch `main` and folder `/ (root)`, then Save.
 
 - Home: https://pandaback.github.io/doppel/
 - Article: https://pandaback.github.io/doppel/qc-finder-workflow-first-agent-purchase/
